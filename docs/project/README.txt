@@ -60,8 +60,8 @@ Architecture in one picture
 |             |--------->| FastAPI, Python 3.12         |
 |             | + Bearer | optimizer: OR-Tools CP-SAT   |               +--------------------------------+
 |             | token    | AI intake and WBS jobs       | SQL as        | Postgres 17                    |
-|             |          | rule-based AI fallbacks      |-------------->| 25 tables, RLS on every one    |
-+-------------+          +------------------------------+ authenticated | 17 migrations, pgTAP tests     |
+|             |          | rule-based AI fallbacks      |-------------->| 26 tables, RLS on every one    |
++-------------+          +------------------------------+ authenticated | 18 migrations, pgTAP tests     |
                                         :                 + the claims  +--------------------------------+
                                         :
                                         : only with ANTHROPIC_API_KEY
@@ -101,7 +101,7 @@ API:
 
 Fill in DATABASE_URL, SUPABASE_URL and CORS_ORIGINS in backend/.env.
 
-Database tables: the 17 files in supabase/migrations/, applied with the Supabase CLI (see supabase/README.md and step 1.5 of DEPLOY_DEMO.txt).
+Database tables: the 18 files in supabase/migrations/, applied with the Supabase CLI (see supabase/README.md and step 1.5 of DEPLOY_DEMO.txt).
 
 Checks before you push. The CI workflow (ci.yml) is currently disabled, so run them locally:
 

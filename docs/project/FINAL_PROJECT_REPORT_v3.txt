@@ -50,7 +50,7 @@ List of Figures
   Figure 1. The NirnAIn workflow: seven steps, the re-planning loop and the dashboard.
   Figure 2. System architecture: web app, API with background jobs, Supabase and the optional Claude integration.
   Figure 3. The intake pipeline as extract, transform and load stages.
-  Figure 4. Core entities (12 of 25 tables) and their one-to-many relationships.
+  Figure 4. Core entities (12 of 26 tables) and their one-to-many relationships.
   Figure 5. From reviewed inputs to an applied plan, with the blocker and remedy loop.
   Figure 6. One AI call: user text in a data block, Claude or the rules, then evidence grounding.
   Figure 7. Project dashboard for the Enterprise Data Platform with Plan v2 in force.
@@ -62,7 +62,7 @@ List of Tables
   Table 1. Research questions and where they are answered.
   Table 2. Related approaches compared with NirnAIn.
   Table 3. Data sources and limits.
-  Table 4. The 25 tables by area (17 migrations).
+  Table 4. The 26 tables by area (18 migrations).
   Table 5. Synthetic demonstration dataset.
   Table 6. Validation layers and units.
   Table 7. Dimensional view behind the dashboard.
@@ -179,7 +179,7 @@ In short: text from the PM, structured planning data, system-generated plan hist
 
 3.1 Sources and Data Model
 
-In short: 25 tables in PostgreSQL, all with RLS (Table 3, Table 4).
+In short: 26 tables in PostgreSQL, all with RLS (Table 3, Table 4).
 
 Table 3. Data sources and limits.
 
@@ -200,14 +200,14 @@ Table 3. Data sources and limits.
 |                 | public API                                       |                                         |
 +-----------------+--------------------------------------------------+-----------------------------------------+
 
-Table 4. The 25 tables by area (17 migrations).
+Table 4. The 26 tables by area (18 migrations).
 
 +--------------------------+-----------------------------------------------------------------------------------+
 | Area                     | Tables                                                                            |
 +--------------------------+-----------------------------------------------------------------------------------+
 | Tenancy (3)              | organizations, organization_members, profiles                                     |
 | Projects (3)             | projects, notifications, audit_events                                             |
-| Intake (4)               | source_documents, intake_runs, scope_items, ai_jobs                               |
+| Intake and AI (5)        | source_documents, intake_runs, scope_items, ai_jobs, ai_usage_events              |
 | WBS (4)                  | wbs_nodes, dependencies, task_skill_requirements, milestones                      |
 | Resources (6)            | employees, employee_skills, skills, allocations, project_team_members,            |
 |                          | project_skills                                                                    |
@@ -278,7 +278,7 @@ Figure 3. The intake pipeline as extract, transform and load stages.
 
 In short: a normalized relational schema for operations, with a dimensional view for analytics (Figure 4, Table 7).
 
-Figure 4. Core entities (12 of 25 tables) and their one-to-many relationships.
+Figure 4. Core entities (12 of 26 tables) and their one-to-many relationships.
 
     +---------------+ 1:N +----------+ 1:N +-----------+ 1:N +-------------------+
     | organizations |---->| projects |---->| wbs_nodes |---->| dependencies      |
@@ -416,8 +416,9 @@ Table 11. Test layers and results.
 | Backend unit and API tests         | 68 files: optimizer, AI and        | 534 passed in 24 s                 |
 | (pytest)                           | intake, change control, APIs,      |                                    |
 |                                    | platform                           |                                    |
-| Database tests (pgTAP)             | 12 files: tenancy, RLS, uploads,   | 124 planned assertions, in rolled- |
-|                                    | apply, cross-project links         | back transactions                  |
+| Database tests (pgTAP)             | 13 files: tenancy, RLS, uploads,   | 137 planned assertions, in rolled- |
+|                                    | apply, cross-project links, AI     | back transactions                  |
+|                                    | usage                              |                                    |
 | API end-to-end suite               | 239 business scenarios in a fresh  | 235 pass, 1 fail (low priority), 3 |
 |                                    | workspace                          | informational                      |
 | Browser click-through              | Every screen, button and focus     | First run 144 of 179 passed; final |
@@ -467,7 +468,7 @@ Table 13. Code-standards audit before and after the refactoring pass.
 | Files over 500 lines                   | 4              | 1               | 0            |
 +----------------------------------------+----------------+-----------------+--------------+
 
-The release runs on Render (https://nirnain-web.onrender.com) with a Supabase database: 17 migrations, 25 tables, RLS on each. Checks confirmed health, CORS limited to the website, hidden API docs, refused weak passwords and unauthenticated calls, and no server errors. At the product owner's request, Claude is enabled on the hosted API.
+The release runs on Render (https://nirnain-web.onrender.com) with a Supabase database: 18 migrations, 26 tables, RLS on each. Checks confirmed health, CORS limited to the website, hidden API docs, refused weak passwords and unauthenticated calls, and no server errors. At the product owner's request, Claude is enabled on the hosted API.
 
 6 Conclusions and Impact
 
@@ -486,7 +487,7 @@ Table 14. Research questions answered.
 |                              |                    | recomputed to the cent by the QA pack                    |
 | RQ3 Controlled change        | Yes                | Capacity cut absorbed through a priced decision; stale   |
 |                              |                    | plans refused with HTTP 409                              |
-| RQ4 Secure, tested SaaS      | Yes                | RLS on all 25 tables; 534 unit tests; 235 of 236 end-to- |
+| RQ4 Secure, tested SaaS      | Yes                | RLS on all 26 tables; 534 unit tests; 235 of 236 end-to- |
 |                              |                    | end checks pass                                          |
 +------------------------------+--------------------+----------------------------------------------------------+
 
@@ -692,7 +693,7 @@ Listing 5. Repository structure (main folders).
     ├── backend/tests/      pytest suite (534 tests)
     ├── src/                React and TypeScript web application
     ├── supabase/
-    │   ├── migrations/     17 SQL migrations (25 tables with RLS)
+    │   ├── migrations/     18 SQL migrations (26 tables with RLS)
     │   └── tests/database/ pgTAP tests
     ├── tests/e2e/api/      API end-to-end suite (239 checks)
     ├── scripts/            demo seed and code-index generator

@@ -25,8 +25,8 @@ NirnAIn has three parts: a single-page web app, an API, and Supabase (database a
 |             |--------->| FastAPI, Python 3.12         |
 |             | + Bearer | optimizer: OR-Tools CP-SAT   |               +--------------------------------+
 |             | token    | AI intake and WBS jobs       | SQL as        | Postgres 17                    |
-|             |          | rule-based AI fallbacks      |-------------->| 25 tables, RLS on every one    |
-+-------------+          +------------------------------+ authenticated | 17 migrations, pgTAP tests     |
+|             |          | rule-based AI fallbacks      |-------------->| 26 tables, RLS on every one    |
++-------------+          +------------------------------+ authenticated | 18 migrations, pgTAP tests     |
                                         :                 + the claims  +--------------------------------+
                                         :
                                         : only with ANTHROPIC_API_KEY

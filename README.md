@@ -131,7 +131,7 @@ Real screens from the demo build (seeded demo data: Jane Doe's workspace).
 | Web app | React 19 · Vite · Tailwind v4 · TypeScript · React Router 7 · TanStack Query · supabase-js (sign-in) | `src/` |
 | API | Python 3.12 · FastAPI · SQLAlchemy 2 (async, asyncpg) · pydantic v2 · OR-Tools CP-SAT | `backend/` |
 | AI | Anthropic Claude through `backend/app/ai/` (key on the API only); rule-based fallbacks | `backend/app/ai/` |
-| Database and sign-in | Supabase: Postgres 17, Auth, Row Level Security (17 migrations, pgTAP tests) | `supabase/` |
+| Database and sign-in | Supabase: Postgres 17, Auth, Row Level Security (18 migrations, pgTAP tests) | `supabase/` |
 | Hosting | Render static site + Render web service (Docker) + Supabase, all on free plans | `backend/Dockerfile`, [docs/DEPLOY_DEMO.md](docs/DEPLOY_DEMO.md) |
 | Automation | GitHub Actions: web, api and database checks (`ci.yml`, currently disabled) and a daily keep-alive (`keepalive.yml`) | `.github/workflows/` |
 
@@ -230,7 +230,7 @@ Feature-to-code map: [INDEX.txt](INDEX.txt).
 │   ├── app/api/v1/         REST endpoints (/api/v1)
 │   └── tests/              unit and API tests (no database needed)
 ├── supabase/
-│   ├── migrations/         the only way the schema changes (17 files)
+│   ├── migrations/         the only way the schema changes (18 files)
 │   └── tests/database/     pgTAP tests (RLS isolation, triggers, constraints)
 ├── tests/
 │   ├── README.md           every test suite and its command

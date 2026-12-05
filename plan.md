@@ -569,7 +569,7 @@ Audio STT intake · OCR for scanned PDFs · real-time collaboration on the WBS �
 |---|------|--------|
 | 1 | Foundation: DB schema + RLS, FastAPI, Supabase Auth UI, CI/CD | ✅ Done (branch `feat/foundation`) |
 | 2 | Render services `nirnain-web` (static site) + `nirnain-api` (web service), base variables | ✅ Done |
-| 3 | Supabase production project (us-east-1), 17 migrations live, keys wired into Render | ✅ Done |
+| 3 | Supabase production project (us-east-1), 18 migrations live, keys wired into Render | ✅ Done |
 | 4 | PRs #1–#3 merged; CI green; migrations auto-pushed on `main`; web + api live; `main` protected (PR + 4 checks, squash-only) | ✅ Done |
 | 4a | Render connected to GitHub; both services auto-deploy from `main` | ✅ Done |
 | 4b | NirnAIn redesign from Figma Make (PR #5), landing page at `/` + dashboard at `/dashboard` (PR #7) | ✅ Done |
