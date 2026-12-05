@@ -132,7 +132,8 @@ The documents:
 • FreshCart demo walkthrough – Files: FRESHCART_DEMO_WALKTHROUGH.docx, FRESHCART_DEMO_WALKTHROUGH.txt. What it covers: Demo data sheet, pre-recording checklist and the screen-by-screen script for the recording.
 • Full hosting guide – Files: DEPLOY_DEMO.docx, DEPLOY_DEMO.txt. What it covers: Every hosting step in detail (also docs/DEPLOY_DEMO.md).
 • How the code is kept on GitHub – Files: GITHUB_UPLOAD_STEPS.docx, GITHUB_UPLOAD_STEPS.txt. What it covers: Clone, update, commit and push, with the secret checks before every push.
-• Capstone presentation – Files: NirnAIn_Capstone_Presentation.pptx. What it covers: 24 slides with speaker notes, aligned with the applied research report.
+• Capstone presentation – Files: NirnAIn_Capstone_Presentation.pptx, NirnAIn_Capstone_Presentation.pdf. What it covers: 26 slides with speaker notes, aligned with the applied research report.
+• Capstone talking script – Files: NirnAIn_Capstone_Talking_Script.docx. What it covers: Who says what on each slide, with timings (15 minutes plus 5 minutes of questions) and a question cheat sheet.
 
 At the root of the repository: the team engineering guidelines are in CONTRIBUTING.md, the original architecture and roadmap in plan.md, and the feature-to-code map in INDEX.txt ("where is the code for …?"; regenerate it with python3.12 scripts/build_code_index.py). The API and database guides are backend/README.md and supabase/README.md; every test suite is listed in tests/README.md.
 

@@ -214,7 +214,7 @@ The documentation package for the NirnAIn demo is in [docs/project/](docs/projec
 | Full hosting guide | [DEPLOY_DEMO.docx](docs/project/DEPLOY_DEMO.docx) | [DEPLOY_DEMO.txt](docs/project/DEPLOY_DEMO.txt) |
 | How the code is kept on GitHub | [GITHUB_UPLOAD_STEPS.docx](docs/project/GITHUB_UPLOAD_STEPS.docx) | [GITHUB_UPLOAD_STEPS.txt](docs/project/GITHUB_UPLOAD_STEPS.txt) |
 
-Capstone presentation: [NirnAIn_Capstone_Presentation.pptx](docs/project/NirnAIn_Capstone_Presentation.pptx) (24 slides with speaker notes, aligned with the applied research report).
+Capstone presentation: [NirnAIn_Capstone_Presentation.pptx](docs/project/NirnAIn_Capstone_Presentation.pptx) (26 slides with speaker notes, aligned with the applied research report; also as [PDF](docs/project/NirnAIn_Capstone_Presentation.pdf)). Talking script: [NirnAIn_Capstone_Talking_Script.docx](docs/project/NirnAIn_Capstone_Talking_Script.docx) (who says what on each slide; 15 minutes plus 5 minutes of questions).
 
 API and database guides: [backend/README.md](backend/README.md) · [supabase/README.md](supabase/README.md).
 Feature-to-code map: [INDEX.txt](INDEX.txt).

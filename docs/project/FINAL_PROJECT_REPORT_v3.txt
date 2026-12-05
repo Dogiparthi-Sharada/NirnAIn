@@ -376,7 +376,7 @@ Figure 7. Project dashboard for the Enterprise Data Platform with Plan v2 in for
 
 Does it work on a realistic project, and how well is it tested?
 
-In short: the walkthrough absorbed a capacity cut with one priced decision; 521 unit tests and 235 of 236 end-to-end checks pass.
+In short: the walkthrough absorbed a capacity cut with one priced decision; 534 unit tests and 235 of 236 end-to-end checks pass.
 
 5.1 Case Study: Plan v1 to Plan v2
 
@@ -413,7 +413,7 @@ Table 11. Test layers and results.
 +------------------------------------+------------------------------------+------------------------------------+
 | Layer                              | Scope                              | Result                             |
 +------------------------------------+------------------------------------+------------------------------------+
-| Backend unit and API tests         | 67 files: optimizer, AI and        | 521 passed in 15.3 s               |
+| Backend unit and API tests         | 68 files: optimizer, AI and        | 534 passed in 24 s                 |
 | (pytest)                           | intake, change control, APIs,      |                                    |
 |                                    | platform                           |                                    |
 | Database tests (pgTAP)             | 12 files: tenancy, RLS, uploads,   | 124 planned assertions, in rolled- |
@@ -486,7 +486,7 @@ Table 14. Research questions answered.
 |                              |                    | recomputed to the cent by the QA pack                    |
 | RQ3 Controlled change        | Yes                | Capacity cut absorbed through a priced decision; stale   |
 |                              |                    | plans refused with HTTP 409                              |
-| RQ4 Secure, tested SaaS      | Yes                | RLS on all 25 tables; 521 unit tests; 235 of 236 end-to- |
+| RQ4 Secure, tested SaaS      | Yes                | RLS on all 25 tables; 534 unit tests; 235 of 236 end-to- |
 |                              |                    | end checks pass                                          |
 +------------------------------+--------------------+----------------------------------------------------------+
 
@@ -689,7 +689,7 @@ Listing 5. Repository structure (main folders).
     │   ├── changes/        change detection and plan comparison
     │   ├── optimization/   CP-SAT model, costing, blockers, remedies, inputs hash
     │   └── repositories/   SQL queries under the caller's RLS context
-    ├── backend/tests/      pytest suite (521 tests)
+    ├── backend/tests/      pytest suite (534 tests)
     ├── src/                React and TypeScript web application
     ├── supabase/
     │   ├── migrations/     17 SQL migrations (25 tables with RLS)

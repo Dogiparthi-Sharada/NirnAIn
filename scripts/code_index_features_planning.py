@@ -277,7 +277,7 @@ TESTS = (
             "Backend unit and API tests (pytest)",
             "backend/tests",
             "",
-            "Run with `cd backend && uv run pytest` (521 tests); folders mirror the app packages.",
+            "Run with `cd backend && uv run pytest` (534 tests); folders mirror the app packages.",
         ),
         (
             "Database security tests (pgTAP)",

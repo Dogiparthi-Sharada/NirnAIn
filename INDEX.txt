@@ -93,7 +93,7 @@ I. Dashboard and planning assistant
   * Where is the planning assistant? - backend/app/api/v1/assistant.py -> ask_assistant(). Answers questions about the current page and project using its live context (ai/assistant.py).
 
 J. Tests and tooling
-  * Backend unit and API tests (pytest) - backend/tests. Run with `cd backend && uv run pytest` (521 tests); folders mirror the app packages.
+  * Backend unit and API tests (pytest) - backend/tests. Run with `cd backend && uv run pytest` (534 tests); folders mirror the app packages.
   * Database security tests (pgTAP) - supabase/tests/database. Check RLS, deletes, applying a run and uploads directly in Postgres.
   * End-to-end API scenarios - tests/e2e/api/run_api_suite.py -> main(). About 240 business scenarios across all 7 steps against a running API, without Claude tokens.
   * Demo data seed (Jane Doe's projects) - scripts/seed_demo/seed_demo.py -> main(). Creates the demo account and five projects through the public API, up to Plan v2.
