@@ -7,7 +7,7 @@
 **[▶ Live demo: nirnain-web.onrender.com](https://nirnain-web.onrender.com)** · sign in as `jane.doe@nirnain.demo` / `JaneDemo2026!`
 <br/><sub>Free hosting: the first page can take about a minute while the API wakes up.</sub>
 
-Authors: Sharada Dogiparthi (Team Lead), Srilekha Budithi, Rakshitha Venigella<br/>
+Author: Sharada Dogiparthi<br/>
 BAN 693 Capstone Project, California State University, East Bay
 
 [![Keep-alive](https://github.com/Dogiparthi-Sharada/NirnAIn/actions/workflows/keepalive.yml/badge.svg)](https://github.com/Dogiparthi-Sharada/NirnAIn/actions/workflows/keepalive.yml)
